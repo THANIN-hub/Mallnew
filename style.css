@@ -11,7 +11,7 @@ body{
 }
 .container{
     width: 900px;
-    height: 900px;
+    min-height: 900px;
     margin: 0;
     background-color: rgb(149, 189, 207);
 }
@@ -47,22 +47,20 @@ ul li a{
 .col1{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    height: 350px;
+    min-height: 350px;
 }
 .col2{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    height: 550px;
+    min-height: 550px;
 }
 .col-items1{
-   
     background-color: rgb(149, 189, 207);
     color: rgb(30, 50, 68);
     text-align: left;
     padding: 2rem;
 }
 .col-items2{
-   
     background-color: rgb(149, 189, 207);
     color: rgb(30, 50, 68);
     text-align: left;
@@ -80,12 +78,13 @@ ul li a{
 }
 .my-button {
     background-color: rgb(30, 50, 68);
-    color:  rgb(149, 189, 207);
+    color: rgb(149, 189, 207);
     padding: 12px 25px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
+    margin-top: 10px;
 }
 
 .my-button:hover {

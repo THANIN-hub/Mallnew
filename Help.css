@@ -11,7 +11,7 @@ body{
 }
 .container{
     width: 900px;
-    height: 900px;
+    min-height: 900px;
     margin: 0;
     background-color: rgb(149, 189, 207);
 }
@@ -47,13 +47,12 @@ ul li a{
 .col1{
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    height: 350px;
+    min-height: 350px;
 }
 .item1{
     border: 1px solid rgb(255, 255, 255);
     background-color: rgb(149, 189, 207);
     color: rgb(30, 50, 68);
-    text-align: left;
     padding: 2rem;
     text-align: center;
 }

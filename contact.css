@@ -11,7 +11,7 @@ body{
 }
 .container{
     width: 900px;
-    height: 900px;
+    min-height: 900px;
     margin: 0;
     background-color: rgb(255, 255, 255);
 }
@@ -46,7 +46,7 @@ ul li a{
 .col1{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    height: 350px;
+    min-height: 350px;
 }
 .item1{
     border: 1px solid rgb(255, 255, 255);
@@ -58,7 +58,7 @@ ul li a{
 .col2{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    height: 350px;
+    min-height: 350px;
 }
 .item2{
     border: 1px solid rgb(255, 255, 255);
@@ -69,12 +69,13 @@ ul li a{
 }
 .my-button {
     background-color: rgb(30, 50, 68);
-    color:  rgb(149, 189, 207);
+    color: rgb(149, 189, 207);
     padding: 12px 25px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
+    margin-top: 10px;
 }
 
 .my-button:hover {
