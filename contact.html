@@ -3,40 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="stylesheet" href="contact.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+    <title>Contact - ประธานเอ็มพาเที่ยว</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="navbar">
-     <div class="logo"><img src="img/LOGO.PNG" alt="Logo" width="200" height="70"></div>
-    <ul>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo"><a href="index.html"><img src="img/LOGO.PNG" alt="ประธานเอ็มพาเที่ยว"></a></div>
+      <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="Help.html">Help</a></li>
-    </ul>
-        </div>
-        <div class="col1">
-            <div class="item1">
-                <img src="img/เพจภูกระดึง1.png" alt="เพจภูกระดึง">
-                <button onclick="window.location.href='https://www.facebook.com/PKDnationalpark?mibextid=ZbWKwL'" class="my-button">facebook</button>
-                <button onclick="window.location.href='https://maps.app.goo.gl/K9jV59VQx3Vc8PGr7'" class="my-button">Google map</button>
-                <button onclick="alert('Phonnumber 081-234-5678')" class="my-button">Phone</button>
-            </div>
-        </div>
-        <div class="col2">
-            <div class="item2">
-                 <img src="img/เพจเขาใหญ่.png" alt="เพจเขาใหญ่">
-                <button onclick="window.location.href='https://www.facebook.com/KhaoYaiNationalPark1962/?locale=th_TH'" class="my-button">facebook</button>
-                <button onclick="window.location.href='https://maps.app.goo.gl/Qq4WJf1AyLvNDU1D7'" class="my-button">Google map</button>
-                <button onclick="alert('Phonnumber 086-092-6529')" class="my-button">Phone</button>
-            </div>
-        </div>
-    <div class="footer"></div>
-    </div>
+      </ul>
+    </nav>
+
+    <main class="content-section">
+      <div class="section-header">
+        <h1>ช่องทางติดต่อและแผนที่เดินทาง</h1>
+        <p>ติดต่อสอบถามข้อมูลกับทางอุทยานแห่งชาติได้โดยตรงผ่านช่องทางด้านล่าง</p>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="info-card">
+          <img src="img/เพจภูกระดึง1.png" alt="เพจอุทยานแห่งชาติภูกระดึง">
+          <h2>อุทยานแห่งชาติภูกระดึง</h2>
+          <p>จังหวัดเลย • สอบถามข้อมูลการขึ้นเขาและจองที่พัก</p>
+          <div class="btn-group">
+            <button onclick="window.location.href='https://www.facebook.com/PKDnationalpark?mibextid=ZbWKwL'" class="my-button">Facebook</button>
+            <button onclick="window.location.href='https://maps.app.goo.gl/K9jV59VQx3Vc8PGr7'" class="my-button secondary">Google Map</button>
+            <button onclick="alert('เบอร์โทรศัพท์ติดต่อ: 081-234-5678')" class="my-button secondary">เบอร์โทร</button>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <img src="img/เพจเขาใหญ่.png" alt="เพจอุทยานแห่งชาติเขาใหญ่">
+          <h2>อุทยานแห่งชาติเขาใหญ่</h2>
+          <p>จังหวัดนครราชสีมา • สอบถามข้อมูลเส้นทางและจุดกางเต็นท์</p>
+          <div class="btn-group">
+            <button onclick="window.location.href='https://www.facebook.com/KhaoYaiNationalPark1962/?locale=th_TH'" class="my-button">Facebook</button>
+            <button onclick="window.location.href='https://maps.app.goo.gl/Qq4WJf1AyLvNDU1D7'" class="my-button secondary">Google Map</button>
+            <button onclick="alert('เบอร์โทรศัพท์ติดต่อ: 086-092-6529')" class="my-button secondary">เบอร์โทร</button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 <span>ประธานเอ็มพาเที่ยว</span> • แนะนำสถานที่ท่องเที่ยวอุทยานแห่งชาติในประเทศไทย</p>
+    </footer>
+  </div>
 </body>
 </html>

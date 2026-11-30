@@ -3,38 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BLOG</title>
-    <link rel="stylesheet" href="blog.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+    <title>Blog - ประธานเอ็มพาเที่ยว</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-    <div class="navbar">
-     <div class="logo"><img src="img/LOGO.PNG" alt="Logo" width="200" height="70"></div>
-    <ul>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo"><a href="index.html"><img src="img/LOGO.PNG" alt="ประธานเอ็มพาเที่ยว"></a></div>
+      <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
         <li><a href="Help.html">Help</a></li>
-    </ul>
-    </div>
-         <div class="col1">
-            <div class="item1">
-                <img src="img/ภูกระดึงเอ็ม.jpg" alt="อุทยานแห่งชาติภูกระดึง">
-                <h1>อุทยานแห่งชาติภูกระดึง</h1>
-                <button onclick="window.location.href='https://nps.dnp.go.th/parksdetail.php?id=62'" class="my-button">GO TO WEB</button>
-            </div>
-         </div>
-         <div class="col2">
-            <div class="item2">
-                 <img src="img/เขาใหญ่เอ็ม.jpg" alt="อุทยานแห่งชาติเขาใหญ่">
-                 <h1>อุทยานแห่งชาติเขาใหญ่</h1>
-                 <button onclick="window.location.href='https://www.khaoyainationalpark.com/'" class="my-button">GO TO WEB</button>
-            </div>
-        </div>
-    <div class="footer"></div>
-    </div>
+      </ul>
+    </nav>
+
+    <main class="content-section">
+      <div class="section-header">
+        <h1>บทความและข้อมูลอุทยานแห่งชาติ</h1>
+        <p>รวมลิงก์ข้อมูลอย่างเป็นทางการสำหรับการวางแผนเดินทางท่องเที่ยว</p>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="info-card">
+          <img src="img/ภูกระดึงเอ็ม.jpg" alt="อุทยานแห่งชาติภูกระดึง">
+          <h2>อุทยานแห่งชาติภูกระดึง</h2>
+          <p>ตรวจสอบข้อมูลการจองบ้านพัก ลานกางเต็นท์ และช่วงเวลาเปิด-ปิดฤดูกาลท่องเที่ยวภูกระดึง</p>
+          <div class="btn-group">
+            <button onclick="window.location.href='https://nps.dnp.go.th/parksdetail.php?id=62'" class="my-button">เข้าสู่เว็บไซต์อุทยาน &rarr;</button>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <img src="img/เขาใหญ่เอ็ม.jpg" alt="อุทยานแห่งชาติเขาใหญ่">
+          <h2>อุทยานแห่งชาติเขาใหญ่</h2>
+          <p>ข้อมูลเส้นทางศึกษาธรรมชาติ จุดกางเต็นท์ และข้อปฏิบัติในการท่องเที่ยวผืนป่ามรดกโลก</p>
+          <div class="btn-group">
+            <button onclick="window.location.href='https://www.khaoyainationalpark.com/'" class="my-button">เข้าสู่เว็บไซต์อุทยาน &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 <span>ประธานเอ็มพาเที่ยว</span> • แนะนำสถานที่ท่องเที่ยวอุทยานแห่งชาติในประเทศไทย</p>
+    </footer>
+  </div>
 </body>
 </html>
